@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+
+# Django specific
+staticfiles/
+media/
